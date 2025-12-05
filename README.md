@@ -7,6 +7,8 @@ Jarvis-st is a simple Streamlit-based PDF chatbot that lets you upload one or mo
 
 Quick start
 -----------
+
+- Install Ollama at https://ollama.com/download and pull a model of your choice, a little and simple LLM is sufficient
 - Create and activate your Conda environment:
 
 ```powershell
