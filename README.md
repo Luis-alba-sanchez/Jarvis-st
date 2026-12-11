@@ -8,7 +8,7 @@ Jarvis-st is a simple Streamlit-based PDF chatbot that lets you upload one or mo
 Quick start
 -----------
 
-- Install Ollama at https://ollama.com/download and pull a model of your choice, a little and simple LLM is sufficient
+- Install Ollama at https://ollama.com/download and pull a model of your choice, a small LLM is sufficient
 - Create and activate your Conda environment:
 
 ```powershell
@@ -31,7 +31,6 @@ Files
 -----
 - `main.py`: Streamlit app UI and main logic.
 - `utils.py`: PDF parsing, document chunking, FAISS vector index creation, caching helpers.
-- `requirements.txt`: Python dependencies.
 
 Key concepts
 ------------
@@ -63,7 +62,7 @@ streamlit cache clear
 
 Security and privacy
 --------------------
-- Uploaded PDFs are processed locally in memory in this app. You can upload sensitive documents unless you control the environment.
+- Uploaded PDFs are processed locally in memory in this app. Do not upload sensitive documents unless you control the environment.
 - If you point the app to remote LLM services, be mindful of data sent to third-party APIs.
 
 Next improvements
